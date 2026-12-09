@@ -1,6 +1,6 @@
 # groundstation — session rules
 
-A Development Seed labs prototype. Full architecture in `docs/architecture.md`, test conventions in `evals/README.md`, the artifact attribution model in `docs/stack.md`.
+A Development Seed prototype. Full architecture in `docs/architecture.md`, test conventions in `evals/README.md`, the artifact attribution model in `docs/stack.md`.
 
 ## Scope: minimalist, mostly MCP
 

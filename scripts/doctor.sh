@@ -21,7 +21,7 @@ bad()  { echo "  ${C_BAD}[XX]${C_R} $1"; echo "       ${C_BAD}fix:${C_R} $2"; fa
 note() { echo "  ${C_NOTE}[!!]${C_R} $1"; warn=$((warn+1)); }
 
 echo "     .  *      ${C_ACC}groundstation${C_R}"
-echo "  --=${C_ACC}<o>${C_R}=--   ${C_DIM}Development Seed labs · preflight${C_R}"
+echo "  --=${C_ACC}<o>${C_R}=--   ${C_DIM}Development Seed · preflight${C_R}"
 echo "     '"
 echo
 

@@ -35,7 +35,7 @@
     <p class="meta">2020 (annual composite) · grdi-vnl-raster</p>
     <p class="caption">The Nile delta from VIIRS night lights, 2020 annual composite. Not Black Marble: no Black Marble item covers the delta.</p>
     <div class="credit">
-      <div>Development Seed labs · STAC · TiTiler · grdi-vnl-raster via NASA VEDA</div>
+      <div>Development Seed · STAC · TiTiler · grdi-vnl-raster via NASA VEDA</div>
       <div>license: MIT</div>
       <div class="stack-list"><div>the stack behind this card (Cloud Native Geospatial):</div><div><b class="ds">eoAPI</b> — NASA VEDA&#x27;s catalog and raster APIs run on an eoAPI deployment, so every VEDA layer here is served by it</div><div><b class="ds">pgstac</b> — the database NASA VEDA keeps its catalog in</div><div><b class="ds">stac-fastapi</b> — the STAC API NASA VEDA answers searches with</div><div><b class="ds">stac-fastapi-collection-discovery</b> — search_datasets queries multiple catalogs concurrently and filters collections in-process by place and resolution following this pattern</div><div><b>NASA VEDA</b> — source of grdi-vnl-raster</div><div><b>STAC</b> — found grdi-vnl-raster</div><div><b class="ds">TiTiler</b> — serving grdi-vnl-raster via openveda.cloud</div><div><b class="ds">titiler-pgstac</b> — the tiler behind NASA VEDA, serving grdi-vnl-raster</div><div><b>Cloud object storage</b> — streaming from Azure Blob (VEDA)</div><div><b>COG + HTTP range requests</b> — streaming only the bytes each tile needs</div></div>
     </div>

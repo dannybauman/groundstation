@@ -1,7 +1,7 @@
 {
   "title": "groundstation field test №9: five flows the new tools make possible, run on three PRs before they merged",
   "heading": "THE FIELD TEST №9",
-  "sub": "groundstation · 5 flows · 3 stumbles · 0 rate limits · 5 learnings · October 25, 2026 · Development Seed labs",
+  "sub": "groundstation · 5 flows · 3 stumbles · 0 rate limits · 5 learnings · October 25, 2026 · Development Seed",
   "lede": "This edition ran on PRs #49, #50 and #51, stacked on #48 and unmerged, in-process on the branch at version 0.20.0 rather than through the MCP server. Five flows a person would actually ask: tomorrow's temperature from an HRRR Zarr store, which collections cover an island at 10 m, when the next satellite passes over it, a month of Sentinel-2 cached to a parquet archive and searched by bbox with the network cut, and a county conditions read and a separate smoke frame. Every <b>returned</b> block is verbatim tool output; the paragraph under it is our reading. Each card keeps what went wrong.",
   "stats": [
     {
@@ -85,5 +85,5 @@
     }
   ],
   "repro": "git clone https://github.com/dannybauman/groundstation && cd groundstation\ngit checkout stop-5/geoparquet-archives     # until #48 to #51 merge, then main\nbash scripts/doctor.sh                      # walks the setup chain, prints the fix\nuv run evals/unit_checks.py                 # offline checks\nuv run scripts/field_test.py docs/field-test-2026-10-25.cases.json   # rebuild this page",
-  "footer": "field test №9 · October 25, 2026 · run on PRs #49, #50 and #51 stacked on #48, before merge · version 0.20.0 · five flows, five learnings · groundstation · Development Seed labs"
+  "footer": "field test №9 · October 25, 2026 · run on PRs #49, #50 and #51 stacked on #48, before merge · version 0.20.0 · five flows, five learnings · groundstation · Development Seed"
 }

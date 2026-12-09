@@ -27,7 +27,7 @@ from typing import Any
 
 import httpx
 
-UA = {"User-Agent": "groundstation/0.1 (Development Seed labs prototype)"}
+UA = {"User-Agent": "groundstation/0.1 (Development Seed prototype)"}
 # titiler.xyz is a shared community endpoint with rate limits (429s under heavy
 # use) — point GROUNDSTATION_TITILER at your own TiTiler deployment for real work
 TITILER = os.environ.get("GROUNDSTATION_TITILER", "https://titiler.xyz")
@@ -2952,6 +2952,7 @@ __BRAND__
     color: var(--mid); background: rgba(247,244,239,.85); padding: 2px 8px; border-radius: 6px; }
   /* no lift: notes, side labels and the scrubber share that corner and the attribution bar's height varies */
   @media (max-width: 500px) { #credit { display: none; } }
+  #credit a { color: inherit; }
   #mapL { position: absolute; inset: 0; z-index: 1; }
   #divider { position: absolute; top: 0; bottom: 0; width: 3px; margin-left: -1.5px; background: var(--ink);
     z-index: 3; cursor: ew-resize; touch-action: none; }
@@ -2978,7 +2979,7 @@ __BRAND__
 <div id="map"></div>
 __TLBAR__
 <div id="panel"><h1>__TITLE__</h1><p>__SUBTITLE__</p><details class="fold" open><summary>Layers</summary><div id="toggles"></div></details>__STACMAP__</div>
-<div id="credit">groundstation · Development Seed labs · STAC + TiTiler</div>
+<div id="credit">groundstation · <a href="https://developmentseed.org" target="_blank" rel="noopener">Development Seed</a> · STAC + TiTiler</div>
 __STACK__
 __LEGEND__
 <script>
@@ -4131,6 +4132,7 @@ __BRAND__
     color: var(--mid); background: rgba(247,244,239,.85); padding: 2px 8px; border-radius: 6px; }
   /* no lift: notes, side labels and the scrubber share that corner and the attribution bar's height varies */
   @media (max-width: 500px) { #credit { display: none; } }
+  #credit a { color: inherit; }
   .clean #panel, .clean #credit, .clean #stack-toggle, .clean #stack,
   .clean .maplibregl-ctrl-top-right { display: none !important; }
 </style>
@@ -4143,7 +4145,7 @@ __BRAND__
   <button id="flythrough">Fly through</button><button id="reset">Reset view</button>
 __EXTRA__
 </div>
-<div id="credit">groundstation · Development Seed labs · STAC + TiTiler · terrain: AWS Terrarium (open)</div>
+<div id="credit">groundstation · <a href="https://developmentseed.org" target="_blank" rel="noopener">Development Seed</a> · STAC + TiTiler · terrain: AWS Terrarium (open)</div>
 __STACK__
 <script>
 const STYLE = __STYLE__;
@@ -4436,7 +4438,7 @@ __BRAND__
     __CAPTION__
     __LEGEND__
     <div class="credit">
-      <div>Development Seed labs · __ENGINE__ · __SOURCE__</div>
+      <div>Development Seed · __ENGINE__ · __SOURCE__</div>
       __LICENSE__
       __STACK__
     </div>

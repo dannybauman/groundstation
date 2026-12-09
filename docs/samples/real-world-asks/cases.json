@@ -1,7 +1,7 @@
 {
  "title": "groundstation field test №20: 5 asks Danny brought, Mt St Helens 1980, Hurricane Patricia 2015, the Swiss glaciers, the Eagle Creek fire 2017 and Portland right now",
  "heading": "THE FIELD TEST №20",
- "sub": "groundstation · 5 prompts · 5 live artifacts · 2 works, 3 partly, 0 not yet · October 27, 2026 · Development Seed labs",
+ "sub": "groundstation · 5 prompts · 5 live artifacts · 2 works, 3 partly, 0 not yet · October 27, 2026 · Development Seed",
  "lede": "These 5 cards are the README's front-page examples. The old 3 had no source in any field test: an audit found their numbers nowhere in docs/, so they are replaced by real asks about places Danny knows, with every number on the README quoted from a card below. 2 of the 5 run on Landsat: Mt St Helens in 1980, years before Sentinel-2, on Landsat 2 and 3 MSS scenes, and Hurricane Patricia in 2015 on Landsat 8. The Eagle Creek fire of 2017 is the one card that can use compare_dates, since Sentinel-2 on Earth Search reaches 2017. Portland asks the live feeds about today. Each learning opens with what the tools could do for the ask: <b>Works</b>, <b>Partly</b> or <b>Not yet</b>. Run on main at 0.59.0.",
  "stats": [
   {
@@ -85,5 +85,5 @@
   }
  ],
  "repro": "git clone https://github.com/dannybauman/groundstation && cd groundstation\nbash scripts/doctor.sh                      # walks the setup chain, prints the fix\nuv run evals/unit_checks.py                 # 209 offline checks\nuv run scripts/field_test.py docs/field-test-2026-10-27-no20.cases.json",
- "footer": "field test №20 · 5 prompts · 5 live artifacts · 2 works, 3 partly, 0 not yet · October 27, 2026 · run on main at 0.59.0 · groundstation · Development Seed labs"
+ "footer": "field test №20 · 5 prompts · 5 live artifacts · 2 works, 3 partly, 0 not yet · October 27, 2026 · run on main at 0.59.0 · groundstation · Development Seed"
 }

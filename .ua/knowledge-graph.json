@@ -2445,7 +2445,7 @@
   {
    "order": 1,
    "title": "Project Overview",
-   "description": "Start with the README: groundstation is a Development Seed labs prototype that puts Earth observation data in the hands of AI agents. Ask a question about any place on Earth and it finds fresh satellite imagery, active events, and weather, then hands back an interactive map. Everything runs against public, keyless endpoints, so it demos anywhere with nothing to sign up for.",
+   "description": "Start with the README: groundstation is a Development Seed prototype that puts Earth observation data in the hands of AI agents. Ask a question about any place on Earth and it finds fresh satellite imagery, active events, and weather, then hands back an interactive map. Everything runs against public, keyless endpoints, so it demos anywhere with nothing to sign up for.",
    "nodeIds": [
     "document:README.md"
    ]
