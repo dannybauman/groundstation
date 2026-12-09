@@ -186,4 +186,12 @@ Any TiTiler with the `/stac` router works. One catch: NAIP and Landsat on Earth 
 - `docs/plan-2026-10-devseed-stack.md`: the plan, most of it shipped (the smoke forecast, Zarr stores, cross-catalog search, stac-geoparquet archives); the open items are at the end
 - For deeper exploration, [stac-map](https://github.com/developmentseed/stac-map) renders COGs in the browser with [deck.gl-raster](https://github.com/developmentseed/deck.gl-raster). Tiles and pixel math use [TiTiler](https://github.com/developmentseed/titiler)
 
-MIT licensed, see `LICENSE`.
+## Made possible by
+
+groundstation is a [Development Seed](https://developmentseed.org) project, exploring what it looks like when an AI agent can reach the open Earth observation archive as easily as a web page. It stands on open source Development Seed builds and maintains, among them [TiTiler](https://github.com/developmentseed/titiler), [eoAPI](https://eoapi.dev), [stac-map](https://github.com/developmentseed/stac-map) and [Gazet](https://github.com/developmentseed/gazet), alongside the wider STAC community. `docs/stack.md` lists every component and who builds it.
+
+Interested in using groundstation with your own data, or in supporting its development? [Get in touch](https://developmentseed.org/contact).
+
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright Development Seed.

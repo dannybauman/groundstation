@@ -333,7 +333,7 @@ def build(cases_path: str | Path, maintainer: bool = True) -> Path:
         .replace("__STATS__", stats)
         .replace("__ROUNDS__", "\n\n".join(rounds_html))
         .replace("__REPRO__", repro)
-        .replace("__FOOTER__", spec.get("footer", "groundstation · Development Seed labs"))
+        .replace("__FOOTER__", spec.get("footer", "groundstation · Development Seed"))
     )
     out = Path(cases_path).with_suffix("").with_suffix(".html")  # x.cases.json -> x.html
     out.write_text(html, encoding="utf-8")
