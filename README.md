@@ -185,6 +185,7 @@ Any TiTiler with the `/stac` router works. One catch: NAIP and Landsat on Earth 
 - `docs/architecture.md`: how it fits together and what is left out on purpose
 - `docs/plan-2026-10-devseed-stack.md`: the plan, most of it shipped (the smoke forecast, Zarr stores, cross-catalog search, stac-geoparquet archives); the open items are at the end
 - For deeper exploration, [stac-map](https://github.com/developmentseed/stac-map) renders COGs in the browser with [deck.gl-raster](https://github.com/developmentseed/deck.gl-raster). Tiles and pixel math use [TiTiler](https://github.com/developmentseed/titiler)
+- To browse a STAC catalog on a map inside a Claude or ChatGPT chat, see [stachat](https://github.com/developmentseed/stachat-vg), a work in progress that starts on NASA VEDA
 
 ## Made possible by
 
